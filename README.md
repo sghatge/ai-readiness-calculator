@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/portfolio/repo-card.svg" width="520" alt="ai readiness calculator bespoke project visual">
+<img src="assets/linkedin/12-ai-readiness.svg" width="720" alt="ai readiness calculator bespoke project visual — OPSFORGE LinkedIn showcase">
 
 **INDEPENDENT ENGINEERING PORTFOLIO · AI READINESS CALCULATOR**
 
